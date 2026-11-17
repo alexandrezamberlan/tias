@@ -1,1 +1,0 @@
-# fazer open router
