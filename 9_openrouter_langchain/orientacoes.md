@@ -8,7 +8,16 @@ Os tutoriais estão disponíveis em:
     - tutorial_2_langchain.md com template_langchain.py.
 
 ### Tutorial 1 (OpenRouter) 
-    - 9 passos: ambiente virtual, chave em .env, primeira chamada, prompt de sistema e parâmetros, chat com histórico, streaming, consulta ao catálogo de modelos, comparação entre dois modelos e modelo de reserva (opcional). Traz também o tratamento de erros, uma tabela de problemas comuns e um exercício de aula.
+    - 9 passos: 
+        - ambiente virtual, 
+        - chave em .env, 
+        - primeira chamada, prompt de sistema e parâmetros,
+        - chat com histórico, 
+        - streaming, 
+        - consulta ao catálogo de modelos, 
+        - comparação entre dois modelos e modelo de reserva (opcional). 
+    
+    - Traz também o tratamento de erros, uma tabela de problemas comuns e um exercício de aula.
 
 ### Tutorial 2 (LangChain)
     - 8 passos: conexão com a OpenRouter, invoke, prompt template e cadeias (prompt | llm | parser), chat com histórico, streaming, saída estruturada com Pydantic e um agente simples com uma ferramenta de cálculo de IMC (opcional). Também tem tabela de problemas e exercício.
