@@ -87,7 +87,8 @@ client = OpenAI(
 resposta = client.chat.completions.create(
     model=os.getenv("MODELO", "openai/gpt-4o-mini"),
     messages=[
-        {"role": "user", "content": "Explique em duas frases o que é triagem em saúde."}
+        {"role": "user",
+         "content": "Explique em duas frases o que é triagem em saúde."}
     ],
 )
 
