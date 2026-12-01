@@ -4,3 +4,5 @@ venv
 *.exe
 *.obj
 .DS_Store
+.env
+tutorial_openrouter_langchain
